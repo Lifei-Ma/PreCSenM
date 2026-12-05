@@ -75,3 +75,9 @@ CS.score = PreCSenM(sig.genes = sig.genes, ExprMat = your_expression_matrix)
 ​	•	**Export:** This function can be exported for use in R-based pipelines.
 
 ​	•	For any further assistance, you can review the provided example file. If you have any questions, feel free to reach out via email at lifei_ma@@126.com!
+
+**Citation**
+
+If you use PreCSenM in your research, please cite:
+
+Ma L, Li H, Li Y, et al. Machine learning-based definition of cellular senescence reveals pro-senescence potential implications in lung adenocarcinoma. *Genome Medicine*. 2026;18:193. https://doi.org/10.1186/s13073-026-01686-y. PMID: [43114432](https://pubmed.ncbi.nlm.nih.gov/43114432/).
